@@ -1,5 +1,3 @@
-markdown
-
 \# github-mcp-server
 
 
