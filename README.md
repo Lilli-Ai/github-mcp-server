@@ -2,7 +2,7 @@
 
 A custom MCP (Model Context Protocol) server that connects to the GitHub REST API, letting an AI assistant list repositories, read issues, and create issues directly.
 
-Built from scratch to understand how MCP servers work under the hood: no wrapper libraries, direct HTTP requests via `httpx`.
+Built from scratch with no wrapper libraries: the server calls the GitHub REST API directly over HTTP with httpx.
 
 ## Tools
 
